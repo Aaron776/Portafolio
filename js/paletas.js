@@ -112,7 +112,7 @@
       if (darkComparison) {
         doc.documentElement.dataset.theme = "dark";
         doc.getElementById("light-theme").media = "not all";
-        const themeSheet = doc.querySelector('link[href="temas.css"]');
+        const themeSheet = doc.querySelector('link[href="css/temas.css"]');
         if (themeSheet) themeSheet.media = selected === "original" ? "all" : "not all";
       }
       if (!darkComparison && !doc.getElementById("preview-fonts")) {
@@ -148,7 +148,7 @@
     selectedType = button.dataset.type; apply();
   }));
   frame.addEventListener("load", apply);
-  fetch("estilos.css").then(response => {
+  fetch("../css/estilos.css").then(response => {
     if (!response.ok) throw new Error("CSS unavailable");
     return response.text();
   }).then(css => { source = css; apply(); }).catch(() => {

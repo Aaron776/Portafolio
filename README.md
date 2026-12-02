@@ -6,14 +6,15 @@ Portafolio personal de Aaron Ortiz, Ingeniero en Software. Reúne experiencia, f
 
 - `index.html`: inicio, sobre mí, experiencia, formación, proyectos destacados, habilidades y contacto.
 - `mas_proyectos.html`: catálogo completo con buscador por nombre, tecnología o descripción.
-- `estilos.css`, `perla-zafiro.css` y `temas.css`: composición, paleta clara y tema oscuro.
+- `css/`: composición, paleta clara y tema oscuro.
 - `js/app.js`: animaciones, contadores, revelado por scroll y barras de dominio.
 - `js/lang.js`: traducciones ES/EN y preferencia guardada en `localStorage`.
 - `js/temas.js`: selector de tema claro/oscuro.
 - `js/chatbot.js`: asistente FAQ guiado, sin APIs externas.
 - `js/email.js`: envío del formulario con EmailJS y mensajes de estado accesibles.
 - `docs/CURRICULUM-SOFTWARE.pdf`: currículum descargable.
-- `img/`: capturas de los sistemas en WebP, con los originales como respaldo.
+- `img/`: favicon, capturas de los sistemas en WebP y los originales como respaldo.
+- `herramientas/`: vistas internas para comparar paletas y tema.
 
 ## Ejecutar en local
 
