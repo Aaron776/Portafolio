@@ -919,11 +919,7 @@ h4 {
     color: var(--ink-faint);
 }
 
-.ledger-num.ledger-live {
-    font-family: var(--font-mono);
-    font-size: 1.02rem;
-    font-weight: 500;
-    letter-spacing: 0.12em;
+.ledger-num.ledger-accent {
     color: var(--copper-bright);
 }
 
@@ -2456,6 +2452,19 @@ h4 {
     transform: none;
 }
 
+/* Salida direccional para que el contenido vuelva a entrar al subir o bajar. */
+.reveal.scroll-exit-up,
+.section-header.scroll-exit-up {
+    opacity: 0;
+    transform: translateY(-22px);
+}
+
+.reveal.scroll-exit-down,
+.section-header.scroll-exit-down {
+    opacity: 0;
+    transform: translateY(22px);
+}
+
 body.nav-open {
     overflow: hidden;
 }
@@ -2953,7 +2962,11 @@ body.nav-open {
     }
 
     .reveal,
+    .reveal.scroll-exit-up,
+    .reveal.scroll-exit-down,
     .section-header,
+    .section-header.scroll-exit-up,
+    .section-header.scroll-exit-down,
     .projects-grid .project-card {
         opacity: 1;
         transform: none;
@@ -2979,5 +2992,271 @@ body.nav-open {
     .chatbot-panel,
     .chatbot-msg {
         animation: none !important;
+    }
+}
+
+/* ============================================================
+   Accesibilidad, legibilidad y componentes nuevos
+   ============================================================ */
+
+main {
+    display: block;
+}
+
+.skip-link {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 1200;
+    padding: 12px 18px;
+    background: var(--copper);
+    color: #1a120b;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transform: translateY(-180%);
+    transition: transform 0.25s var(--ease);
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+    transform: translateY(0);
+    outline: 2px solid var(--ice);
+    outline-offset: 3px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Escala mínima legible: ninguna etiqueta por debajo de 11 px.
+   El bloque de barras de porcentaje se conserva sin cambios. */
+.nav-contact-btn,
+.company,
+.lang-toggle,
+.hero::after,
+.scene::after,
+.plane-back::after,
+.plane-chip .mono,
+.plane-photo .plane-tag,
+.plane-plate .plane-sys,
+.plane-frame .mono,
+.ledger-text,
+.frame-title,
+.frame-id,
+.frame-bottom,
+.stat-kicker,
+.stat-label,
+.period,
+.tech-tag,
+.project-sys,
+.repo-btn,
+.skill-category::before,
+.skill-item,
+.skills-ai-meta,
+.skills-ai-badge,
+.skills-ai-idx,
+.stack-chip,
+.chatbot-status,
+.chatbot-quick-btn,
+.contact-label,
+.social-title,
+.form-group label,
+.footer-subtitle,
+.search-results,
+.footer-bottom,
+.theme-toggle {
+    font-size: 11px;
+}
+
+/* Objetivos táctiles de 44 px */
+.nav-contact-btn,
+.lang-toggle,
+.repo-btn,
+.social-link,
+.footer-social-link,
+.clear-search-btn,
+.chatbot-quick-btn {
+    min-height: 44px;
+}
+
+.lang-toggle {
+    padding-block: 10px;
+}
+
+.nav-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.social-link,
+.footer-social-link {
+    width: 44px;
+    height: 44px;
+}
+
+/* Enlaces de contacto directos */
+.contact-link {
+    display: inline-block;
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2px;
+    transition: color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+    color: var(--copper-bright);
+    border-color: var(--copper);
+}
+
+.contact-link:focus-visible {
+    outline: 2px solid var(--copper);
+    outline-offset: 4px;
+}
+
+/* Formulario: estado en línea en lugar de alert() */
+.form-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.form-status {
+    display: none;
+    margin: 4px 0 16px;
+    padding: 12px 14px;
+    border: 1px solid var(--line-strong);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-status.is-visible {
+    display: block;
+}
+
+.form-status.is-success {
+    border-color: rgba(143, 211, 182, 0.5);
+    background: rgba(143, 211, 182, 0.07);
+    color: var(--verdigris);
+}
+
+.form-status.is-error {
+    border-color: rgba(217, 113, 78, 0.5);
+    background: rgba(217, 113, 78, 0.07);
+    color: var(--terracotta);
+}
+
+#contactForm button[disabled] {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+/* Repositorio privado */
+.repo-btn--private {
+    color: var(--ink-faint);
+    border-style: dashed;
+    cursor: default;
+}
+
+.repo-btn--private:hover {
+    color: var(--ink-faint);
+    border-color: var(--line-strong);
+    background: transparent;
+    gap: 9px;
+}
+
+/* Formación */
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.education-card {
+    padding: 26px 26px 24px;
+}
+
+.education-card .experience-header {
+    gap: 16px;
+}
+
+.education-title {
+    font-family: var(--font-display);
+    font-size: 1.28rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    color: var(--ice);
+}
+
+.education-certs {
+    grid-column: 1 / -1;
+    padding: 26px;
+}
+
+.education-certs-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.1rem;
+    color: var(--ice);
+    margin-bottom: 18px;
+}
+
+.education-certs-title i {
+    color: var(--copper);
+    font-size: 0.9em;
+}
+
+.cert-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 28px;
+}
+
+.cert-list li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+}
+
+.cert-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.55em;
+    width: 5px;
+    height: 5px;
+    background: var(--copper);
+}
+
+/* Ancho de lectura cómodo */
+.about-text {
+    max-width: 62ch;
+}
+
+@media (max-width: 760px) {
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cert-list {
+        grid-template-columns: 1fr;
     }
 }

@@ -22,9 +22,9 @@
       ],
       answers: {
         experience: "Aaron tiene <strong>3 años de experiencia</strong> como desarrollador de software. Trabaja en backend/full stack con PHP, Laravel, Python y Django, y actualmente participa en CruxByte ERP. <a href=\"{experiencia}\" data-chat-link>Ver trayectoria</a>.",
-        projects: "Ha completado <strong>3 proyectos</strong> y desarrollado sistemas de gestión para carnicería, veterinaria, parqueaderos, taller mecánico, gimnasio y más. <a href=\"{proyectos}\" data-chat-link>Ver proyectos</a>.",
-        stack: "Su stack backend/full stack es PHP, Python, Django, Laravel, PostgreSQL, MySQL, JavaScript, Docker y GitHub. <a href=\"{habilidades}\" data-chat-link>Ver habilidades</a>.",
-        contact: "Puedes escribirle desde el formulario de contacto; también encontrarás sus redes en el pie de página. <a href=\"{contacto}\" data-chat-link>Ir a contacto</a>.",
+        projects: "Ha desarrollado <strong>10 sistemas de gestión</strong> —4 destacados en el portafolio— para carnicería, veterinaria, parqueaderos, taller mecánico, gimnasio y más. <a href=\"{proyectos}\" data-chat-link>Ver proyectos</a>.",
+        stack: "Su stack backend/full stack es PHP, Python, Laravel, PostgreSQL, MySQL, JavaScript, Docker y GitHub. <a href=\"{habilidades}\" data-chat-link>Ver habilidades</a>.",
+        contact: "Puedes escribirle a <a href=\"mailto:aronortiz90@yahoo.com\">aronortiz90@yahoo.com</a> o llamar al <a href=\"tel:+593962129090\">+593 96 212 9090</a>. También está el formulario de contacto. <a href=\"{contacto}\" data-chat-link>Ir a contacto</a>.",
         cv: "Puedes descargar su currículum en PDF desde el enlace <a href=\"docs/CURRICULUM-SOFTWARE.pdf\" data-chat-link>Descargar CV</a>.",
         thanks: "Con gusto. Si necesitas algo más, elige una de las opciones rápidas.",
         default: "Puedo ayudarte con <strong>experiencia</strong>, <strong>proyectos</strong>, <strong>stack tecnológico</strong>, <strong>contacto</strong> o <strong>CV</strong>. Elige una opción rápida o escribe una palabra clave."
@@ -49,9 +49,9 @@
       ],
       answers: {
         experience: "Aaron has <strong>3 years of experience</strong> as a software developer. He works across backend/full stack with PHP, Laravel, Python and Django, and currently contributes to CruxByte ERP. <a href=\"{experiencia}\" data-chat-link>View experience</a>.",
-        projects: "He has completed <strong>3 projects</strong> and built management systems for butcher shops, veterinary clinics, parking lots, a mechanic workshop, a gym and more. <a href=\"{proyectos}\" data-chat-link>View projects</a>.",
-        stack: "His backend/full stack is PHP, Python, Django, Laravel, PostgreSQL, MySQL, JavaScript, Docker and GitHub. <a href=\"{habilidades}\" data-chat-link>View skills</a>.",
-        contact: "You can reach him through the contact form; his social links are in the footer too. <a href=\"{contacto}\" data-chat-link>Go to contact</a>.",
+        projects: "He has built <strong>10 management systems</strong> —4 featured in the portfolio— for butcher shops, veterinary clinics, parking lots, a mechanic workshop, a gym and more. <a href=\"{proyectos}\" data-chat-link>View projects</a>.",
+        stack: "His backend/full stack is PHP, Python, Laravel, PostgreSQL, MySQL, JavaScript, Docker and GitHub. <a href=\"{habilidades}\" data-chat-link>View skills</a>.",
+        contact: "You can email him at <a href=\"mailto:aronortiz90@yahoo.com\">aronortiz90@yahoo.com</a> or call <a href=\"tel:+593962129090\">+593 96 212 9090</a>. The contact form is also available. <a href=\"{contacto}\" data-chat-link>Go to contact</a>.",
         cv: "You can download his PDF résumé from <a href=\"docs/CURRICULUM-SOFTWARE.pdf\" data-chat-link>Download CV</a>.",
         thanks: "You're welcome. Pick a quick option if you need anything else.",
         default: "I can help with <strong>experience</strong>, <strong>projects</strong>, <strong>tech stack</strong>, <strong>contact</strong> or <strong>CV</strong>. Choose a quick option or type a keyword."

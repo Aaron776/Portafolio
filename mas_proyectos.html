@@ -4,22 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyectos - Aaron Ortiz</title>
-    <meta name="description" content="Portafolio de proyectos de Aaron Ortiz, Desarrollador de Software con experiencia en PHP, Laravel, MySQL, PostgreSQL, HTML, CSS, JavaScript, Bootstrap, jQuery, Python y más.">
-    <!-- SEO & Social Media Meta Tags -->
+    <meta name="description" content="Catálogo de proyectos de Aaron Ortiz, Ingeniero en Software: sistemas de gestión en PHP, PostgreSQL, MySQL y JavaScript.">
+    <!-- SEO & Social Media Meta Tags.
+         Cuando publiques el sitio, cambia estas URLs por tu dominio real. -->
     <meta name="author" content="Aaron Ortiz">
     <meta name="theme-color" content="#F2F4F7">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://github.com/Aaron776">
-    <meta property="og:title" content="Más Proyectos - Aaron Ortiz | Desarrollador de Software">
+    <meta property="og:url" content="https://github.com/Aaron776/Portafolio">
+    <meta property="og:title" content="Más Proyectos - Aaron Ortiz | Ingeniero en Software">
     <meta property="og:description" content="Explora el catálogo completo de sistemas y aplicaciones desarrolladas por Aaron Ortiz. Soluciones en PHP, PostgreSQL y MySQL.">
-    <meta property="og:image" content="img/foto_perfil.jpg">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Aaron776/Portafolio/aaron/img/foto_perfil.jpg">
+    <meta property="og:image:alt" content="Retrato de Aaron Ortiz, Ingeniero en Software">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1600">
     <meta property="og:site_name" content="Portafolio Aaron Ortiz">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Proyectos de Aaron Ortiz">
     <meta name="twitter:description" content="Catálogo completo de proyectos de desarrollo web.">
-    <meta name="twitter:image" content="img/foto_perfil.jpg">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/Aaron776/Portafolio/aaron/img/foto_perfil.jpg">
 
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
@@ -31,7 +36,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
 </head>
 
-<body>
+<body data-page="catalog">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <!-- Estudio: fondo de luz -->
     <div class="studio-wash" aria-hidden="true"></div>
     <div class="scroll-progress" aria-hidden="true"><span></span></div>
@@ -48,6 +54,7 @@
                     <a href="index.html#inicio" class="nav-link">Inicio</a>
                     <a href="index.html#sobre-mi" class="nav-link">Sobre Mí</a>
                     <a href="index.html#experiencia" class="nav-link">Experiencia</a>
+                    <a href="index.html#formacion" class="nav-link">Formación</a>
                     <a href="index.html#proyectos" class="nav-link">Proyectos</a>
                     <a href="index.html#habilidades" class="nav-link">Habilidades</a>
                     <a href="index.html#contacto" class="nav-contact-btn">Contacto</a>
@@ -61,13 +68,14 @@
         </div>
     </nav>
 
+    <main id="contenido" tabindex="-1">
     <!-- Projects Section -->
     <section id="proyectos" class="projects section section-top">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">
+                <h1 class="section-title">
                     Mis <span class="accent">Proyectos</span>
-                </h2>
+                </h1>
                 <p class="section-subtitle">
                     Todos los sistemas y aplicaciones que he desarrollado
                 </p>
@@ -75,26 +83,27 @@
 
             <!-- Buscador -->
             <div class="search-container reveal">
+                <label class="sr-only" for="searchInput">Buscar proyectos por nombre, tecnología o descripción</label>
                 <div class="search-box">
                     <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
-                    <input type="text" id="searchInput" class="search-input" placeholder="Buscar proyectos por nombre, tecnología o descripción...">
+                    <input type="search" id="searchInput" class="search-input" placeholder="Buscar proyectos por nombre, tecnología o descripción..." aria-controls="projectsGrid" autocomplete="off">
                     <button id="clearSearch" class="clear-search-btn" style="display: none;" aria-label="Limpiar búsqueda">
                         <i class="fa-solid fa-xmark" aria-hidden="true"></i>
                     </button>
                 </div>
-                <div id="searchResults" class="search-results" role="status"></div>
+                <div id="searchResults" class="search-results" role="status" aria-live="polite"></div>
             </div>
 
             <div class="projects-grid reveal" id="projectsGrid">
                 <!-- Proyecto 1 -->
-                <article class="project-card panel3d" data-tilt data-title="Sistema Web de Gestión Penitenciaria" data-tech="PHP PostgreSQL HTML CSS JavaScript PDO CSRF Auditoría" data-description="Sistema web penitenciario con control de accesos por roles, bitácora de auditoría y seguridad (CSRF, validaciones y consultas preparadas) para gestionar internos, visitas, conductas y fichas médicas.">
+                <article class="project-card panel3d" data-tilt data-slug="Sistemas_Gestion_Penintenciaria" data-title="Sistema Web de Gestión Penitenciaria" data-tech="PHP PostgreSQL HTML CSS JavaScript PDO CSRF Auditoría" data-description="Sistema web penitenciario con control de accesos por roles, bitácora de auditoría y seguridad (CSRF, validaciones y consultas preparadas) para gestionar internos, visitas, conductas y fichas médicas.">
                     <div class="project-image">
-                        <img src="img/sistema_penitenciario.jpg" alt="Sistema de Gestión Penitenciaria" loading="lazy">
+                        <img src="img/sistema_penitenciario.webp" alt="Sistema de Gestión Penitenciaria" width="1344" height="600" loading="lazy" decoding="async">
                         
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_05</span>
-                        <h3 class="project-title">Sistema Web de Gestión Penitenciaria</h3>
+                        <h2 class="project-title">Sistema Web de Gestión Penitenciaria</h2>
                         <p class="project-description">Sistema web penitenciario con control de accesos por roles,
                             bitácora de auditoría y seguridad (CSRF, validaciones y consultas preparadas) para gestionar
                             internos, visitas, conductas y fichas médicas.</p>
@@ -105,11 +114,10 @@
                             <span class="tech-tag">JavaScript</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistemas_Gestion_Penintenciaria" class="repo-btn" target="_blank">
-                                <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
-                                <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
-                            </a>
+                            <span class="repo-btn repo-btn--private">
+                                <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                                <span class="repo-btn-text" data-private-label>Repositorio privado</span>
+                            </span>
                         </div>
                     </div>
                 </article>
@@ -117,12 +125,12 @@
                 <!-- Proyecto 2 -->
                 <article class="project-card panel3d" data-tilt data-title="Sistema Web de Gestión para Gimnasios" data-tech="PHP MySQL POO PDO JavaScript HTML CSS DomPDF Roles" data-description="Sistema web para administrar gimnasios con roles (Administrador/Entrenador/Socio), membresías y pagos, control de asistencia y clases, y generación de recibos/reportes en PDF (DomPDF).">
                     <div class="project-image">
-                        <img src="img/sistema_gimnasio.jpg" alt="Gestión de Incidentes Educativos" loading="lazy">
+                        <img src="img/sistema_gimnasio.webp" alt="Sistema de Gestión para Gimnasios" width="1911" height="963" loading="lazy" decoding="async">
                         
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_06</span>
-                        <h3 class="project-title">Sistema Web de Gestión para Gimnasios</h3>
+                        <h2 class="project-title">Sistema Web de Gestión para Gimnasios</h2>
                         <p class="project-description">Sistema web para administrar gimnasios con roles (Administrador,
                             Entrenador y Socio), gestión de membresías y pagos, control de asistencia y clases, y
                             generación de recibos/reportes en PDF (DomPDF).</p>
@@ -133,9 +141,9 @@
                             <span class="tech-tag">DomPDF</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Gestion_Gimnasio" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Gestion_Gimnasio" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -145,12 +153,12 @@
                 <!-- Proyecto 3: Turnos Médicos -->
                 <article class="project-card panel3d" data-tilt data-title="Sistema de Turnos Médicos" data-tech="PHP MySQL Bootstrap JavaScript" data-description="Aplicación para agendar y gestionar turnos en un centro médico, optimizando la atención y reduciendo tiempos de espera.">
                     <div class="project-image">
-                        <img src="img/sistema_turnos.JPG" alt="Sistema de Turnos Médicos" loading="lazy">
+                        <img src="img/sistema_turnos.webp" alt="Sistema de Turnos Médicos" width="1351" height="629" loading="lazy" decoding="async">
                         
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_07</span>
-                        <h3 class="project-title">Sistema de Turnos Médicos</h3>
+                        <h2 class="project-title">Sistema de Turnos Médicos</h2>
                         <p class="project-description">Aplicación para agendar y gestionar turnos en un centro médico, optimizando la atención y reduciendo tiempos de espera.</p>
                         <div class="project-tech">
                             <span class="tech-tag">PHP</span>
@@ -159,9 +167,9 @@
                             <span class="tech-tag">JavaScript</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema-Agendar-Turnos.git" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema-Agendar-Turnos" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -171,12 +179,12 @@
                 <!-- Proyecto 4: Gestión de Incidentes Educativos -->
                 <article class="project-card panel3d" data-tilt data-title="Gestión de Incidentes Educativos" data-tech="PHP PostgreSQL HTML CSS" data-description="Sistema para registrar, gestionar y dar seguimiento a incidentes en instituciones educativas con reportes detallados.">
                     <div class="project-image">
-                        <img src="img/sistema_gestion_incidentes.JPG" alt="Gestión de Incidentes Educativos" loading="lazy">
+                        <img src="img/sistema_gestion_incidentes.webp" alt="Gestión de Incidentes Educativos" width="1352" height="624" loading="lazy" decoding="async">
                         
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_08</span>
-                        <h3 class="project-title">Gestión de Incidentes Educativos</h3>
+                        <h2 class="project-title">Gestión de Incidentes Educativos</h2>
                         <p class="project-description">Sistema para registrar, gestionar y dar seguimiento a incidentes en instituciones educativas con reportes detallados.</p>
                         <div class="project-tech">
                             <span class="tech-tag">PHP</span>
@@ -185,9 +193,9 @@
                             <span class="tech-tag">CSS</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Gestion_Incidentes_Educativos.git" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Gestion_Incidentes_Educativos" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -197,12 +205,12 @@
                 <!-- Proyecto 5: Sistema de Asistencias -->
                 <article class="project-card panel3d" data-tilt data-title="Sistema de Asistencias" data-tech="PHP MySQL Bootstrap jQuery" data-description="Plataforma para controlar la asistencia de personal o estudiantes, con reportes automáticos y estadísticas.">
                     <div class="project-image">
-                        <img src="img/sistema_asistencia.JPG" alt="Sistema de Asistencias" loading="lazy">
+                        <img src="img/sistema_asistencia.webp" alt="Sistema de Asistencias" width="1344" height="628" loading="lazy" decoding="async">
                         
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_09</span>
-                        <h3 class="project-title">Sistema de Asistencias</h3>
+                        <h2 class="project-title">Sistema de Asistencias</h2>
                         <p class="project-description">Plataforma para controlar la asistencia de personal o estudiantes, con reportes automáticos y estadísticas.</p>
                         <div class="project-tech">
                             <span class="tech-tag">PHP</span>
@@ -211,9 +219,9 @@
                             <span class="tech-tag">jQuery</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Asistencias.git" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Asistencias" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -223,12 +231,12 @@
                 <!-- Proyecto 6: Sistema de Citas Peluquería -->
                 <article class="project-card panel3d" data-tilt data-title="Sistema de Citas Peluquería" data-tech="PHP MySQL Bootstrap JavaScript" data-description="Aplicación para reservar citas en un salón de belleza, con gestión de horarios y notificaciones.">
                     <div class="project-image">
-                        <img src="img/sistema_peluqueria.JPG" alt="Sistema de Citas Peluquería" loading="lazy">
+                        <img src="img/sistema_peluqueria.webp" alt="Sistema de Citas Peluquería" width="1360" height="628" loading="lazy" decoding="async">
                         
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_10</span>
-                        <h3 class="project-title">Sistema de Citas Peluquería</h3>
+                        <h2 class="project-title">Sistema de Citas Peluquería</h2>
                         <p class="project-description">Aplicación para reservar citas en un salón de belleza, con gestión de horarios y notificaciones.</p>
                         <div class="project-tech">
                             <span class="tech-tag">PHP</span>
@@ -237,9 +245,9 @@
                             <span class="tech-tag">JavaScript</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistemas_Reservas_Peluqueria.git" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistemas_Reservas_Peluqueria" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -255,6 +263,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -273,6 +283,8 @@
                     <ul class="footer-links">
                         <li><a href="index.html#inicio">Inicio</a></li>
                         <li><a href="index.html#sobre-mi">Sobre Mí</a></li>
+                        <li><a href="index.html#experiencia">Experiencia</a></li>
+                        <li><a href="index.html#formacion">Formación</a></li>
                         <li><a href="mas_proyectos.html">Proyectos</a></li>
                         <li><a href="index.html#habilidades">Habilidades</a></li>
                         <li><a href="index.html#contacto">Contacto</a></li>
@@ -282,16 +294,16 @@
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Conecta Conmigo</h4>
                     <div class="footer-social">
-                        <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="footer-social-link" title="Facebook" target="_blank" rel="noopener">
+                        <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="footer-social-link" title="Facebook" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-facebook-f" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.instagram.com/aronortiz88/" class="footer-social-link" title="Instagram" target="_blank" rel="noopener">
+                        <a href="https://www.instagram.com/aronortiz88/" class="footer-social-link" title="Instagram" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-instagram" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="footer-social-link" title="LinkedIn" target="_blank" rel="noopener">
+                        <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="footer-social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                         </a>
-                        <a href="https://github.com/Aaron776" class="footer-social-link" title="GitHub" target="_blank" rel="noopener">
+                        <a href="https://github.com/Aaron776" class="footer-social-link" title="GitHub" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-github" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -299,12 +311,13 @@
             </div>
 
             <div class="footer-bottom">
-                <p>© 2025 Aaron Ortiz. Desarrollado con ❤️ y mucho código.</p>
+                <p class="footer-copy">© 2026 Aaron Ortiz. Desarrollado con ❤️ y mucho código.</p>
             </div>
         </div>
     </footer>
 
-    <script src="js/app.js"></script>\r\n    <script src="js/lang.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/lang.js"></script>
     <script src="js/chatbot.js"></script>
     <script>
         // Funcionalidad del buscador
@@ -313,6 +326,14 @@
         const projectsGrid = document.getElementById('projectsGrid');
         const projectCards = document.querySelectorAll('.project-card');
         const noResults = document.getElementById('noResults');
+        const searchResults = document.getElementById('searchResults');
+
+        function resultsLabel(n) {
+            if (document.documentElement.lang === 'en') {
+                return n + (n === 1 ? ' project found' : ' projects found');
+            }
+            return n + (n === 1 ? ' proyecto encontrado' : ' proyectos encontrados');
+        }
 
         // Función de búsqueda
         function searchProjects() {
@@ -351,6 +372,8 @@
             } else {
                 clearSearchBtn.style.display = 'none';
             }
+
+            searchResults.textContent = searchTerm === '' ? '' : resultsLabel(visibleCount);
         }
 
         // Event listeners

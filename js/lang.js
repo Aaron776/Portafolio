@@ -3,7 +3,12 @@
 
   const dict = {
     es: {
-      nav: { inicio: "Inicio", sobre: "Sobre Mí", exp: "Experiencia", proyectos: "Proyectos", hab: "Habilidades", contacto: "Contacto" },
+      a11y: {
+        skip: "Saltar al contenido",
+        systems: "Sistemas exhibidos",
+        stats: "Indicadores"
+      },
+      nav: { inicio: "Inicio", sobre: "Sobre Mí", exp: "Experiencia", formacion: "Formación", proyectos: "Proyectos", hab: "Habilidades", contacto: "Contacto" },
       hero: {
         h1Pre: "Hola, soy",
         h1Accent: "Aaron Ortiz",
@@ -11,28 +16,28 @@
         btnPro: "Ver Proyectos",
         btnCon: "Conectar",
         btnCv: "Descargar CV",
-        chip: "SISTEMAS EN LÍNEA · 10 MÓDULOS",
+        chip: "10 SISTEMAS · 4 DESTACADOS",
         tag: "AARON ORTIZ",
         sys: "SISTEMAS",
-        rev: "REV 2025"
+        rev: "REV 2026"
       },
       ledger: [
         ["3", "AÑOS DE EXPERIENCIA"],
-        ["3", "PROYECTOS COMPLETADOS"],
-        ["10+", "SISTEMAS DESARROLLADOS"]
+        ["10+", "SISTEMAS DESARROLLADOS"],
+        ["4", "PROYECTOS DESTACADOS"]
       ],
       about: {
         plate: "Sobre Mí",
         title: "Más que código, <span class=accent>soluciones</span>",
         p1: "Soy un desarrollador de software con enfoque en crear aplicaciones web robustas, escalables y con excelente experiencia de usuario.",
         p2: "Especializado en el desarrollo full-stack con <strong>PHP, Laravel, PostgreSQL, MySQL, JavaScript</strong> y tecnologías modernas. Me apasiona transformar ideas complejas en soluciones simples y funcionales.",
-        p3: "Siempre en búsqueda de nuevos desafíos para seguir aprendiendo y aportando valor a cada proyecto.",
-        s1k: "+ EXPERIENCIA",
-        s1n: "3",
-        s1l: "AÑOS",
-        s2k: "+ PROYECTOS",
+        p3: "He desarrollado 10 sistemas de gestión combinando código limpio, arquitectura escalable y diseño centrado en el usuario. Siempre en búsqueda de nuevos desafíos para seguir aprendiendo.",
+        s1k: "+ SISTEMAS",
+        s1n: "10",
+        s1l: "DESARROLLADOS",
+        s2k: "+ EXPERIENCIA",
         s2n: "3",
-        s2l: "COMPLETADOS"
+        s2l: "AÑOS"
       },
       exp: {
         plate: "Mi Experiencia",
@@ -57,12 +62,33 @@
         ],
         btn: "Ver Todos los Proyectos"
       },
+      edu: {
+        plate: "Mi Formación",
+        title: "Estudios y <span class=accent>certificaciones</span>",
+        sub: "Base académica y credenciales que respaldan mi perfil técnico",
+        d1t: "Ingeniero en Software",
+        d1c: "Universidad Iberoamericana del Ecuador",
+        d1p: "2019 – 2023",
+        d2t: "Bachillerato General Unificado",
+        d2c: "Educación secundaria",
+        d2p: "2013 – 2017",
+        certsTitle: "Certificaciones",
+        certs: [
+          "Cisco Networking Academy · Introducción a la Ciberseguridad",
+          "Cisco Networking Academy · Administración de Amenazas Cibernéticas",
+          "Cisco Networking Academy · Internet de las Cosas y Transformación Digital",
+          "IBM Cloud Essentials V3",
+          "Cloud Computing",
+          "Desarrollo de Apps Móviles"
+        ]
+      },
       proj: {
         plate: "Mis Proyectos",
         title: "Proyectos <span class=accent>destacados</span>",
         sub: "Sistemas reales desarrollados para resolver necesidades empresariales",
         sys: "SISTEMA",
         btn: "Ver Repositorio",
+        priv: "Repositorio privado",
         more: "Ver Más Proyectos"
       },
       skills: {
@@ -105,7 +131,7 @@
         desc: "Desarrollador de software especializado en soluciones modernas con PHP, Laravel, PostgreSQL, MySQL, JavaScript y más.",
         nav: "Navegación",
         social: "Redes Sociales",
-        copy: "© 2025 Aaron Ortiz. Todos los derechos reservados.",
+        copy: "Aaron Ortiz. Desarrollado con ❤️ y mucho código.",
         tag: "CIERRE DE ATLAS"
       },
       catalog: {
@@ -121,7 +147,12 @@
       }
     },
     en: {
-      nav: { inicio: "Home", sobre: "About", exp: "Experience", proyectos: "Projects", hab: "Skills", contacto: "Contact" },
+      a11y: {
+        skip: "Skip to content",
+        systems: "Featured systems",
+        stats: "Highlights"
+      },
+      nav: { inicio: "Home", sobre: "About", exp: "Experience", formacion: "Education", proyectos: "Projects", hab: "Skills", contacto: "Contact" },
       hero: {
         h1Pre: "Hi, I'm",
         h1Accent: "Aaron Ortiz",
@@ -129,28 +160,28 @@
         btnPro: "View Projects",
         btnCon: "Get in Touch",
         btnCv: "Download CV",
-        chip: "SYSTEMS ONLINE · 10 MODULES",
+        chip: "10 SYSTEMS · 4 FEATURED",
         tag: "AARON ORTIZ",
         sys: "SYSTEMS",
-        rev: "REV 2025"
+        rev: "REV 2026"
       },
       ledger: [
         ["3", "YEARS OF EXPERIENCE"],
-        ["3", "PROJECTS COMPLETED"],
-        ["10+", "SYSTEMS DEVELOPED"]
+        ["10+", "SYSTEMS DEVELOPED"],
+        ["4", "FEATURED PROJECTS"]
       ],
       about: {
         plate: "About Me",
         title: "More than code, <span class=accent>solutions</span>",
         p1: "I'm a software developer focused on building robust, scalable web applications with great user experience.",
         p2: "Specialized in full-stack development with <strong>PHP, Laravel, PostgreSQL, MySQL, JavaScript</strong> and modern technologies. I love turning complex ideas into simple, functional solutions.",
-        p3: "Always looking for new challenges to keep learning and adding value to every project.",
-        s1k: "+ EXPERIENCE",
-        s1n: "3",
-        s1l: "YEARS",
-        s2k: "+ PROJECTS",
+        p3: "I have built 10 management systems combining clean code, scalable architecture and user-centered design. Always looking for new challenges to keep learning.",
+        s1k: "+ SYSTEMS",
+        s1n: "10",
+        s1l: "DEVELOPED",
+        s2k: "+ EXPERIENCE",
         s2n: "3",
-        s2l: "COMPLETED"
+        s2l: "YEARS"
       },
       exp: {
         plate: "My Experience",
@@ -175,12 +206,33 @@
         ],
         btn: "View All Projects"
       },
+      edu: {
+        plate: "My Education",
+        title: "Studies and <span class=accent>certifications</span>",
+        sub: "Academic background and credentials that support my technical profile",
+        d1t: "Software Engineer",
+        d1c: "Universidad Iberoamericana del Ecuador",
+        d1p: "2019 – 2023",
+        d2t: "General Unified Baccalaureate",
+        d2c: "Secondary education",
+        d2p: "2013 – 2017",
+        certsTitle: "Certifications",
+        certs: [
+          "Cisco Networking Academy · Introduction to Cybersecurity",
+          "Cisco Networking Academy · Cyber Threat Management",
+          "Cisco Networking Academy · Internet of Things and Digital Transformation",
+          "IBM Cloud Essentials V3",
+          "Cloud Computing",
+          "Mobile App Development"
+        ]
+      },
       proj: {
         plate: "My Projects",
         title: "Featured <span class=accent>projects</span>",
         sub: "Real systems built to solve business needs",
         sys: "SYSTEM",
         btn: "View Repository",
+        priv: "Private repository",
         more: "View More Projects"
       },
       skills: {
@@ -223,7 +275,7 @@
         desc: "Software developer specialized in modern solutions with PHP, Laravel, PostgreSQL, MySQL, JavaScript and more.",
         nav: "Navigation",
         social: "Social",
-        copy: "© 2025 Aaron Ortiz. All rights reserved.",
+        copy: "Aaron Ortiz. Built with ❤️ and lots of code.",
         tag: "CLOSING ATLAS"
       },
       catalog: {
@@ -290,7 +342,8 @@
       const description = card.querySelector(".project-description");
       const link = card.querySelector(".repo-btn");
       if (!title || !description || !link) return;
-      const slug = new URL(link.href).pathname.split("/").filter(Boolean).pop().replace(/\.git$/, "");
+      const slug = card.dataset.slug || (link.href ? new URL(link.href).pathname.split("/").filter(Boolean).pop().replace(/\.git$/, "") : "");
+      if (!slug) return;
       const translation = projectEnglish[slug];
       if (!translation) return;
       const image = card.querySelector("img");
@@ -322,12 +375,27 @@
       document.querySelectorAll(sel).forEach((el) => (html ? (el.innerHTML = val) : (el.textContent = val)));
     };
 
+    set(".skip-link", t.a11y.skip);
+    const heroStage = document.getElementById("hero-stage");
+    if (heroStage) heroStage.setAttribute("aria-label", t.a11y.systems);
+    const heroLedger = document.querySelector(".hero-ledger");
+    if (heroLedger) heroLedger.setAttribute("aria-label", t.a11y.stats);
+
     setAll(".nav-menu .nav-link[href='#inicio'], .nav-menu .nav-link[href='index.html#inicio']", t.nav.inicio);
     setAll(".nav-menu .nav-link[href='#sobre-mi'], .nav-menu .nav-link[href='index.html#sobre-mi']", t.nav.sobre);
     setAll(".nav-menu .nav-link[href='#experiencia'], .nav-menu .nav-link[href='index.html#experiencia']", t.nav.exp);
+    setAll(".nav-menu .nav-link[href='#formacion'], .nav-menu .nav-link[href='index.html#formacion']", t.nav.formacion);
     setAll(".nav-menu .nav-link[href='#proyectos'], .nav-menu .nav-link[href='index.html#proyectos']", t.nav.proyectos);
     setAll(".nav-menu .nav-link[href='#habilidades'], .nav-menu .nav-link[href='index.html#habilidades']", t.nav.hab);
     setAll(".nav-contact-btn", t.nav.contacto);
+
+    setAll(".footer-links a[href='#inicio'], .footer-links a[href='index.html#inicio']", t.nav.inicio);
+    setAll(".footer-links a[href='#sobre-mi'], .footer-links a[href='index.html#sobre-mi']", t.nav.sobre);
+    setAll(".footer-links a[href='#experiencia'], .footer-links a[href='index.html#experiencia']", t.nav.exp);
+    setAll(".footer-links a[href='#formacion'], .footer-links a[href='index.html#formacion']", t.nav.formacion);
+    setAll(".footer-links a[href='#proyectos'], .footer-links a[href='index.html#proyectos'], .footer-links a[href='mas_proyectos.html']", t.nav.proyectos);
+    setAll(".footer-links a[href='#habilidades'], .footer-links a[href='index.html#habilidades']", t.nav.hab);
+    setAll(".footer-links a[href='#contacto'], .footer-links a[href='index.html#contacto']", t.nav.contacto);
 
     set(".hero-title", `${t.hero.h1Pre} <span class="accent">${t.hero.h1Accent}</span>`, true);
     set(".hero-subtitle", t.hero.sub);
@@ -340,9 +408,13 @@
     set(".scene::after", t.hero.rev);
 
     const ledger = document.querySelectorAll(".ledger-item");
-    if (ledger[0]) { set(".ledger-item:nth-child(1) .ledger-num", t.ledger[0][0]); set(".ledger-item:nth-child(1) .ledger-text", t.ledger[0][1]); }
-    if (ledger[1]) { set(".ledger-item:nth-child(2) .ledger-num", t.ledger[1][0]); set(".ledger-item:nth-child(2) .ledger-text", t.ledger[1][1]); }
-    if (ledger[2]) { set(".ledger-item:nth-child(3) .ledger-num", t.ledger[2][0]); set(".ledger-item:nth-child(3) .ledger-text", t.ledger[2][1]); }
+    ledger.forEach((item, i) => {
+      if (!t.ledger[i]) return;
+      const num = item.querySelector(".ledger-num");
+      if (num && !num.hasAttribute("data-count")) num.textContent = t.ledger[i][0];
+      const label = item.querySelector(".ledger-text");
+      if (label) label.textContent = t.ledger[i][1];
+    });
 
     set("#sobre-mi .section-header::before", t.about.plate);
     set("#sobre-mi .section-title", t.about.title, true);
@@ -351,10 +423,12 @@
     if (ap[1]) ap[1].innerHTML = t.about.p2;
     if (ap[2]) ap[2].textContent = t.about.p3;
     set("#sobre-mi .stat:nth-child(1) .stat-kicker", t.about.s1k);
-    set("#sobre-mi .stat:nth-child(1) .stat-number", t.about.s1n);
+    const stat1 = document.querySelector("#sobre-mi .stat:nth-child(1) .stat-number");
+    if (stat1 && !stat1.hasAttribute("data-count")) stat1.textContent = t.about.s1n;
     set("#sobre-mi .stat:nth-child(1) .stat-label", t.about.s1l);
     set("#sobre-mi .stat:nth-child(2) .stat-kicker", t.about.s2k);
-    set("#sobre-mi .stat:nth-child(2) .stat-number", t.about.s2n);
+    const stat2 = document.querySelector("#sobre-mi .stat:nth-child(2) .stat-number");
+    if (stat2 && !stat2.hasAttribute("data-count")) stat2.textContent = t.about.s2n;
     set("#sobre-mi .stat:nth-child(2) .stat-label", t.about.s2l);
 
     set("#experiencia .section-header::before", t.exp.plate);
@@ -398,12 +472,26 @@
     cruxbyte.items.forEach((text, i) => { if (cruxbyteItems[i]) cruxbyteItems[i].textContent = text; });
     set(".experience-button-container .btn", `<i class="fa-solid fa-briefcase" aria-hidden="true"></i> ${t.exp.btn}`, true);
 
+    set("#formacion .section-header::before", t.edu.plate);
+    set("#formacion .section-title", t.edu.title, true);
+    set("#formacion .section-subtitle", t.edu.sub);
+    set("#formacion .education-card:nth-of-type(1) .education-title", t.edu.d1t);
+    set("#formacion .education-card:nth-of-type(1) .company", t.edu.d1c);
+    set("#formacion .education-card:nth-of-type(1) .period", t.edu.d1p);
+    set("#formacion .education-card:nth-of-type(2) .education-title", t.edu.d2t);
+    set("#formacion .education-card:nth-of-type(2) .company", t.edu.d2c);
+    set("#formacion .education-card:nth-of-type(2) .period", t.edu.d2p);
+    set("#formacion .education-certs-title .education-certs-label", t.edu.certsTitle);
+    const certs = document.querySelectorAll("#formacion .cert-list li");
+    t.edu.certs.forEach((text, i) => { if (certs[i]) certs[i].textContent = text; });
+
     set("#proyectos .section-header::before", t.proj.plate);
     set("#proyectos .section-title", t.proj.title, true);
     set("#proyectos .section-subtitle", t.proj.sub);
     setAll(".project-card .project-sys", t.proj.sys);
     translateProjects(lang);
-    setAll(".repo-btn", `<span>${t.proj.btn}</span><i class="fa-solid fa-arrow-right repo-arrow" aria-hidden="true"></i>`, true);
+    setAll(".repo-btn-text:not([data-private-label])", t.proj.btn);
+    setAll("[data-private-label]", t.proj.priv);
     set(".section-top .experience-button-container .btn, #proyectos ~ .experience-button-container .btn", `<i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${t.proj.more}`, true);
 
     set("#habilidades .section-header::before", t.skills.plate);
@@ -444,19 +532,21 @@
     set(".footer-text", t.footer.desc);
     set(".footer-section:nth-of-type(2) .footer-subtitle", t.footer.nav);
     set(".footer-section:nth-of-type(3) .footer-subtitle", t.footer.social);
-    set(".footer-bottom span:first-child", t.footer.copy);
+    set(".footer-copy", "© " + new Date().getFullYear() + " " + t.footer.copy);
     set(".footer-bottom::after", t.footer.tag);
 
-    set("#proyectos .section-header::before", t.catalog.plate);
-    set("#proyectos .section-title", t.catalog.title, true);
-    set("#proyectos .section-subtitle", t.catalog.sub);
-    const si = document.getElementById("searchInput");
-    if (si) si.setAttribute("placeholder", t.catalog.search);
-    set("#clearSearch", `<i class="fa-solid fa-xmark"></i> ${t.catalog.clear}`, true);
-    set("#resultsCount", t.catalog.count);
-    set("#noResults h3", t.catalog.noneT);
-    set("#noResults p", t.catalog.noneP);
-    if (si?.value) si.dispatchEvent(new Event("input"));
+    if (document.body.dataset.page === "catalog") {
+      set("#proyectos .section-header::before", t.catalog.plate);
+      set("#proyectos .section-title", t.catalog.title, true);
+      set("#proyectos .section-subtitle", t.catalog.sub);
+      const si = document.getElementById("searchInput");
+      if (si) si.setAttribute("placeholder", t.catalog.search);
+      set("#clearSearch", `<i class="fa-solid fa-xmark"></i> ${t.catalog.clear}`, true);
+      set("#resultsCount", t.catalog.count);
+      set("#noResults h3", t.catalog.noneT);
+      set("#noResults p", t.catalog.noneP);
+      if (si?.value) si.dispatchEvent(new Event("input"));
+    }
     set(".footer .nav-logo-name, header .nav-logo-name", "<strong>AARON</strong> ORTIZ", true);
   }
 

@@ -4,22 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portafolio - Aaron Ortiz</title>
-    <meta name="description" content="Portafolio profesional de Aaron Ortiz, Desarrollador de Software con experiencia en PHP, Laravel, MySQL, PostgreSQL, HTML, CSS, JavaScript, Bootstrap, jQuery, Python y más.">
-    <!-- SEO & Social Media Meta Tags -->
+    <meta name="description" content="Portafolio profesional de Aaron Ortiz, Ingeniero en Software con experiencia en PHP, Laravel, MySQL, PostgreSQL, JavaScript, Python y Docker.">
+    <!-- SEO & Social Media Meta Tags.
+         Cuando publiques el sitio, cambia estas URLs por tu dominio real. -->
     <meta name="author" content="Aaron Ortiz">
     <meta name="theme-color" content="#F2F4F7">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://github.com/Aaron776">
-    <meta property="og:title" content="Portafolio - Aaron Ortiz | Desarrollador de Software">
-    <meta property="og:description" content="Descubre los proyectos y habilidades de Aaron Ortiz, experto en PHP, MySQL, PostgreSQL y soluciones web modernas.">
-    <meta property="og:image" content="img/foto_perfil.jpg">
+    <meta property="og:url" content="https://github.com/Aaron776/Portafolio">
+    <meta property="og:title" content="Portafolio - Aaron Ortiz | Ingeniero en Software">
+    <meta property="og:description" content="Descubre los proyectos y habilidades de Aaron Ortiz: PHP, Laravel, MySQL, PostgreSQL y soluciones web modernas.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/Aaron776/Portafolio/aaron/img/foto_perfil.jpg">
+    <meta property="og:image:alt" content="Retrato de Aaron Ortiz, Ingeniero en Software">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1600">
     <meta property="og:site_name" content="Portafolio Aaron Ortiz">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aaron Ortiz - Software Developer">
+    <meta name="twitter:title" content="Aaron Ortiz - Software Engineer">
     <meta name="twitter:description" content="Portafolio profesional de desarrollo backend y full stack.">
-    <meta name="twitter:image" content="img/foto_perfil.jpg">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/Aaron776/Portafolio/aaron/img/foto_perfil.jpg">
 
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preload" as="image" href="img/foto_perfil.jpg" type="image/jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
@@ -31,7 +37,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
 </head>
 
-<body>
+<body data-page="home">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <!-- Estudio: fondo de luz -->
     <div class="studio-wash" aria-hidden="true"></div>
     <div class="scroll-progress" aria-hidden="true"><span></span></div>
@@ -48,6 +55,7 @@
                     <a href="#inicio" class="nav-link">Inicio</a>
                     <a href="#sobre-mi" class="nav-link">Sobre Mí</a>
                     <a href="#experiencia" class="nav-link">Experiencia</a>
+                    <a href="#formacion" class="nav-link">Formación</a>
                     <a href="#proyectos" class="nav-link">Proyectos</a>
                     <a href="#habilidades" class="nav-link">Habilidades</a>
                     <a href="#contacto" class="nav-contact-btn">Contacto</a>
@@ -61,6 +69,7 @@
         </div>
     </nav>
 
+    <main id="contenido" tabindex="-1">
     <!-- Hero Section -->
     <section id="inicio" class="hero">
         <div class="hero-layout">
@@ -84,7 +93,7 @@
                 </div>
             </div>
 
-            <div class="hero-stage" id="hero-stage" aria-label="Sistemas exhibidos">
+            <div class="hero-stage" id="hero-stage" role="group" aria-label="Sistemas exhibidos">
                 <div class="plane-shadow" aria-hidden="true"></div>
                 <div class="scene" id="plane-scene" aria-hidden="true">
                     <div class="plane plane-back" data-z="-70"></div>
@@ -93,7 +102,7 @@
                         <div class="plane-float">
                             <div class="plane-card">
                                 <span class="dot" aria-hidden="true"></span>
-                                <span class="mono">SISTEMAS EN LÍNEA · 10 MÓDULOS</span>
+                                <span class="mono">10 SISTEMAS · 4 DESTACADOS</span>
                             </div>
                         </div>
                     </div>
@@ -110,7 +119,7 @@
                     <div class="plane plane-plate" data-depth="1.25" data-z="95">
                         <div class="plane-float">
                             <div class="plane-card">
-                                <img src="img/sistema_gestion_carniceria.jpg" alt="Sistema de Gestión para Carnicería">
+                                <img src="img/sistema_gestion_carniceria.webp" alt="Sistema de Gestión para Carnicería" width="1280" height="637" decoding="async">
                                 <span class="plane-sys">SYS_01</span>
                             </div>
                         </div>
@@ -127,19 +136,19 @@
             </div>
         </div>
 
-        <div class="hero-ledger reveal" aria-label="Indicadores">
+        <div class="hero-ledger reveal" role="group" aria-label="Indicadores">
             <div class="ledger">
-                <div class="ledger-item">
-                    <span class="ledger-num" data-count="3">3</span>
-                    <span class="ledger-text">Proyectos Completados</span>
-                </div>
                 <div class="ledger-item">
                     <span class="ledger-num" data-count="3">3</span>
                     <span class="ledger-text">Años de Experiencia</span>
                 </div>
                 <div class="ledger-item">
-                    <span class="ledger-num ledger-live">FULL STACK</span>
-                    <span class="ledger-text">PHP · MySQL · PostgreSQL</span>
+                    <span class="ledger-num ledger-accent" data-count="10" data-suffix="+">10+</span>
+                    <span class="ledger-text">Sistemas Desarrollados</span>
+                </div>
+                <div class="ledger-item">
+                    <span class="ledger-num" data-count="4">4</span>
+                    <span class="ledger-text">Proyectos Destacados</span>
                 </div>
             </div>
         </div>
@@ -170,17 +179,17 @@
                         <p>Soy <strong>Aaron Ortiz</strong>, un desarrollador de software con 3 años de experiencia
                             construyendo soluciones digitales. Manejo tecnologías como PHP, MySQL, PostgreSQL, Laravel,
                             HTML, CSS, JavaScript, Bootstrap 5, jQuery, Git, GitHub, UI/UX Design y Python.</p>
-                        <p>He completado 3 proyectos que combinan código limpio, arquitectura escalable y diseño
-                            centrado en el usuario. Me apasiona crear aplicaciones que optimicen procesos y mejoren la
-                            experiencia digital.</p>
+                        <p>He desarrollado 10 sistemas de gestión que combinan código limpio, arquitectura
+                            escalable y diseño centrado en el usuario. Me apasiona crear aplicaciones que optimicen
+                            procesos y mejoren la experiencia digital.</p>
                         <p>Mi objetivo es seguir creciendo como profesional y aportar valor a través de soluciones
                             tecnológicas innovadoras.</p>
                     </div>
                     <div class="stats reveal">
                         <div class="stat" data-tilt>
                             <span class="stat-kicker">Registro · 01</span>
-                            <div class="stat-number" data-count="3">3</div>
-                            <div class="stat-label">Proyectos Completados</div>
+                            <div class="stat-number" data-count="10" data-suffix="+">10+</div>
+                            <div class="stat-label">Sistemas Desarrollados</div>
                         </div>
                         <div class="stat" data-tilt>
                             <span class="stat-kicker">Registro · 02</span>
@@ -296,6 +305,63 @@
         </div>
     </section>
 
+    <!-- Education Section -->
+    <section id="formacion" class="education section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Mi <span class="accent">Formación</span>
+                </h2>
+                <p class="section-subtitle">
+                    Estudios y certificaciones que respaldan mi base técnica
+                </p>
+            </div>
+
+            <div class="education-grid reveal">
+                <div class="education-card panel3d" data-tilt>
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                        </div>
+                        <div class="experience-title-content">
+                            <h3 class="education-title">Ingeniero en Software</h3>
+                            <span class="company">Universidad Iberoamericana del Ecuador</span>
+                            <span class="period">2019 – 2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card panel3d" data-tilt>
+                    <div class="experience-header">
+                        <div class="experience-icon icon-amber">
+                            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                        </div>
+                        <div class="experience-title-content">
+                            <h3 class="education-title">Bachillerato General Unificado</h3>
+                            <span class="company">Educación secundaria</span>
+                            <span class="period">2013 – 2017</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-certs panel3d" data-tilt>
+                    <h3 class="education-certs-title">
+                        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+                        <span class="education-certs-label">Certificaciones</span>
+                    </h3>
+                    <ul class="cert-list">
+                        <li>Cisco Networking Academy · Introducción a la Ciberseguridad</li>
+                        <li>Cisco Networking Academy · Administración de Amenazas Cibernéticas</li>
+                        <li>Cisco Networking Academy · Internet de las Cosas y Transformación Digital</li>
+                        <li>IBM Cloud Essentials V3</li>
+                        <li>Cloud Computing</li>
+                        <li>Desarrollo de Apps Móviles</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Projects Section -->
     <section id="proyectos" class="projects section">
         <div class="container">
@@ -311,7 +377,7 @@
                 <!-- Proyecto 1: Carnicería -->
                 <article class="project-card panel3d" data-tilt>
                     <div class="project-image">
-                        <img src="img/sistema_gestion_carniceria.jpg" alt="Sistema de Gestión para Carnicería" loading="lazy" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Carniceria'">
+                        <img src="img/sistema_gestion_carniceria.webp" alt="Sistema de Gestión para Carnicería" width="1280" height="637" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Carniceria'">
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_01</span>
@@ -324,9 +390,9 @@
                             <span class="tech-tag">MVC</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Gestion_Carniceria" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Gestion_Carniceria" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -336,7 +402,7 @@
                 <!-- Proyecto 2: Veterinaria -->
                 <article class="project-card panel3d" data-tilt>
                     <div class="project-image">
-                        <img src="img/sistema_gestion_veterinaria.jpg" alt="Sistema de Gestión para Clínica Veterinaria" loading="lazy" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Veterinaria'">
+                        <img src="img/sistema_gestion_veterinaria.webp" alt="Sistema de Gestión para Clínica Veterinaria" width="1883" height="967" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Veterinaria'">
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_02</span>
@@ -349,9 +415,9 @@
                             <span class="tech-tag">PHPMailer</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Gestion_Veterinaria" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Gestion_Veterinaria" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -361,7 +427,7 @@
                 <!-- Proyecto 3: Parqueadero -->
                 <article class="project-card panel3d" data-tilt>
                     <div class="project-image">
-                        <img src="img/sistema_gestion_parqueadero.jpg" alt="Sistema de Gestión de Parqueaderos" loading="lazy" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Parqueadero'">
+                        <img src="img/sistema_gestion_parqueadero.webp" alt="Sistema de Gestión de Parqueaderos" width="1280" height="700" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Parqueadero'">
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_03</span>
@@ -374,9 +440,9 @@
                             <span class="tech-tag">Módulos</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Gestion_Parqueadero" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Gestion_Parqueadero" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -386,7 +452,7 @@
                 <!-- Proyecto 4: Taller Mecánico -->
                 <article class="project-card panel3d" data-tilt>
                     <div class="project-image">
-                        <img src="img/sistema_gestion_taller_mecanico.jpg" alt="Sistema de Gestión para Taller Mecánico" loading="lazy" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Taller+Mecanico'">
+                        <img src="img/sistema_gestion_taller_mecanico.webp" alt="Sistema de Gestión para Taller Mecánico" width="1280" height="637" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Taller+Mecanico'">
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_04</span>
@@ -399,9 +465,9 @@
                             <span class="tech-tag">DomPDF</span>
                         </div>
                         <div class="project-actions">
-                            <a href="https://github.com/Aaron776/Sistema_Gestion_Taller_Mecanico" class="repo-btn" target="_blank">
+                            <a href="https://github.com/Aaron776/Sistema_Gestion_Taller_Mecanico" class="repo-btn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
-                                Ver Repositorio
+                                <span class="repo-btn-text">Ver Repositorio</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square repo-arrow" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -465,6 +531,8 @@
                     <div class="skill-list">
                         <span class="skill-item">PostgreSQL</span>
                         <span class="skill-item">MySQL</span>
+                        <span class="skill-item">SQL Server</span>
+                        <span class="skill-item">SQLite</span>
                     </div>
                 </div>
 
@@ -489,6 +557,8 @@
                         <span class="skill-item">Git</span>
                         <span class="skill-item">Docker</span>
                         <span class="skill-item">GitHub</span>
+                        <span class="skill-item">Selenium</span>
+                        <span class="skill-item">Scrum</span>
                     </div>
                 </div>
 
@@ -530,26 +600,24 @@
             <div class="stack-marquee" role="region" aria-label="Stack tecnológico" tabindex="0">
                 <div class="stack-marquee__track">
                     <div class="stack-marquee__group">
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt=""><span>PHP</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt=""><span>Python</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt=""><span>Django</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt=""><span>Laravel</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt=""><span>PostgreSQL</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt=""><span>MySQL</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt=""><span>JavaScript</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt=""><span>Docker</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt=""><span>GitHub</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="" width="18" height="18"><span>PHP</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" width="18" height="18"><span>Python</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" width="18" height="18"><span>Laravel</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" width="18" height="18"><span>PostgreSQL</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="" width="18" height="18"><span>MySQL</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" width="18" height="18"><span>JavaScript</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" width="18" height="18"><span>Docker</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="" width="18" height="18"><span>GitHub</span></span>
                     </div>
                     <div class="stack-marquee__group" aria-hidden="true">
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt=""><span>PHP</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt=""><span>Python</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt=""><span>Django</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt=""><span>Laravel</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt=""><span>PostgreSQL</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt=""><span>MySQL</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt=""><span>JavaScript</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt=""><span>Docker</span></span>
-                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt=""><span>GitHub</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="" width="18" height="18"><span>PHP</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" width="18" height="18"><span>Python</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" width="18" height="18"><span>Laravel</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="" width="18" height="18"><span>PostgreSQL</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="" width="18" height="18"><span>MySQL</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" width="18" height="18"><span>JavaScript</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" width="18" height="18"><span>Docker</span></span>
+                        <span class="stack-chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="" width="18" height="18"><span>GitHub</span></span>
                     </div>
                 </div>
             </div>
@@ -676,7 +744,7 @@
                         </div>
                         <div class="contact-details">
                             <div class="contact-label">Email</div>
-                            <div class="contact-value">aronortiz90@yahoo.com</div>
+                            <a class="contact-value contact-link" href="mailto:aronortiz90@yahoo.com">aronortiz90@yahoo.com</a>
                         </div>
                     </div>
 
@@ -686,7 +754,7 @@
                         </div>
                         <div class="contact-details">
                             <div class="contact-label">Teléfono</div>
-                            <div class="contact-value">+593 96 212 9090</div>
+                            <a class="contact-value contact-link" href="tel:+593962129090">+593 96 212 9090</a>
                         </div>
                     </div>
 
@@ -703,16 +771,16 @@
                     <div class="social-section">
                         <h3 class="social-title">Conecta Conmigo</h3>
                         <div class="social-links">
-                            <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="social-link" title="Facebook" target="_blank" rel="noopener">
+                            <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="social-link" title="Facebook" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-facebook-f" aria-hidden="true"></i>
                             </a>
-                            <a href="https://www.instagram.com/aronortiz88/" class="social-link" title="Instagram" target="_blank" rel="noopener">
+                            <a href="https://www.instagram.com/aronortiz88/" class="social-link" title="Instagram" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-instagram" aria-hidden="true"></i>
                             </a>
-                            <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="social-link" title="LinkedIn" target="_blank" rel="noopener">
+                            <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                             </a>
-                            <a href="https://github.com/Aaron776" class="social-link" title="GitHub" target="_blank" rel="noopener">
+                            <a href="https://github.com/Aaron776" class="social-link" title="GitHub" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
                             </a>
                         </div>
@@ -722,30 +790,32 @@
                 <!-- Formulario de contacto -->
                 <div class="contact-form panel3d" data-tilt>
                     <h3 class="panel-heading">Envíame un Mensaje</h3>
-                    <form id="contactForm">
+                    <form id="contactForm" aria-describedby="formStatus">
                         <!-- Honeypot field (hidden from users) -->
-                        <div style="display: none;">
+                        <div class="form-honeypot" aria-hidden="true">
                             <input type="text" name="honeypot" id="honeypot" tabindex="-1" autocomplete="off">
                         </div>
                         <div class="form-group">
                             <label for="name">Nombre completo *</label>
-                            <input type="text" id="name" name="name" required>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
                         </div>
 
                         <div class="form-group">
                             <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" required>
+                            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" required>
                         </div>
 
                         <div class="form-group">
                             <label for="subject">Asunto *</label>
-                            <input type="text" id="subject" name="subject" required>
+                            <input type="text" id="subject" name="subject" autocomplete="off" required>
                         </div>
 
                         <div class="form-group">
                             <label for="message">Mensaje *</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <textarea id="message" name="message" rows="5" autocomplete="off" required></textarea>
                         </div>
+
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
 
                         <button type="submit" class="btn btn-primary btn-full">
                             <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enviar Mensaje
@@ -755,6 +825,8 @@
             </div>
         </div>
     </section>
+
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -773,6 +845,8 @@
                     <ul class="footer-links">
                         <li><a href="#inicio">Inicio</a></li>
                         <li><a href="#sobre-mi">Sobre Mí</a></li>
+                        <li><a href="#experiencia">Experiencia</a></li>
+                        <li><a href="#formacion">Formación</a></li>
                         <li><a href="#proyectos">Proyectos</a></li>
                         <li><a href="#habilidades">Habilidades</a></li>
                         <li><a href="#contacto">Contacto</a></li>
@@ -782,16 +856,16 @@
                 <div class="footer-section">
                     <h4 class="footer-subtitle">Conecta Conmigo</h4>
                     <div class="footer-social">
-                        <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="footer-social-link" title="Facebook" target="_blank" rel="noopener">
+                        <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="footer-social-link" title="Facebook" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-facebook-f" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.instagram.com/aronortiz88/" class="footer-social-link" title="Instagram" target="_blank" rel="noopener">
+                        <a href="https://www.instagram.com/aronortiz88/" class="footer-social-link" title="Instagram" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-instagram" aria-hidden="true"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="footer-social-link" title="LinkedIn" target="_blank" rel="noopener">
+                        <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="footer-social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                         </a>
-                        <a href="https://github.com/Aaron776" class="footer-social-link" title="GitHub" target="_blank" rel="noopener">
+                        <a href="https://github.com/Aaron776" class="footer-social-link" title="GitHub" target="_blank" rel="noopener noreferrer">
                             <i class="fab fa-github" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -799,7 +873,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>© 2025 Aaron Ortiz. Desarrollado con ❤️ y mucho código.</p>
+                <p class="footer-copy">© 2026 Aaron Ortiz. Desarrollado con ❤️ y mucho código.</p>
             </div>
         </div>
     </footer>

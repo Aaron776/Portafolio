@@ -183,6 +183,16 @@
     var counters = document.querySelectorAll("[data-count]");
     if (!counters.length) return;
 
+    function setFinal(el) {
+      var target = parseInt(el.getAttribute("data-count"), 10);
+      el.textContent = target + (el.getAttribute("data-suffix") || "");
+    }
+
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      counters.forEach(setFinal);
+      return;
+    }
+
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         var el = entry.target;
@@ -190,7 +200,7 @@
         el.dataset.done = "1";
         var target = parseInt(el.getAttribute("data-count"), 10);
         var suffix = el.getAttribute("data-suffix") || "";
-        var dur = reduceMotion ? 0 : 1500;
+        var dur = 1500;
         var start = performance.now();
 
         function tick(now) {
@@ -200,42 +210,60 @@
           if (p < 1) requestAnimationFrame(tick);
           else el.textContent = target + suffix;
         }
-        if (reduceMotion) {
-          el.textContent = target + suffix;
-        } else {
-          requestAnimationFrame(tick);
-        }
+        requestAnimationFrame(tick);
         observer.unobserve(el);
       });
     }, { threshold: 0.6 });
 
-    counters.forEach(function (el) { observer.observe(el); });
+    counters.forEach(function (el) {
+      el.textContent = "0" + (el.getAttribute("data-suffix") || "");
+      observer.observe(el);
+    });
   }
 
   /* ---------- Revelado por secciones + progreso ---------- */
   function initScrollReveal() {
-    var reveals = document.querySelectorAll(".reveal");
-    var headers = document.querySelectorAll(".section-header");
+    var targets = [];
+    document.querySelectorAll(".reveal").forEach(function (el) {
+      targets.push({ el: el, active: "reveal-in" });
+    });
+    document.querySelectorAll(".section-header").forEach(function (el) {
+      targets.push({ el: el, active: "in" });
+    });
 
-    var revealObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("reveal-in");
-          revealObserver.unobserve(entry.target);
+    function updateTransitions() {
+      var vh = window.innerHeight;
+
+      // Primero se leen todas las cajas y después se escriben las clases:
+      // así se evita forzar un reflow por cada elemento en cada scroll.
+      var states = targets.map(function (item) {
+        var rect = item.el.getBoundingClientRect();
+        return {
+          el: item.el,
+          active: item.active,
+          visible: rect.bottom > 0 && rect.top < vh,
+          above: rect.bottom <= 0
+        };
+      });
+
+      states.forEach(function (state) {
+        var el = state.el;
+        if (state.visible) {
+          el.classList.remove("scroll-exit-up", "scroll-exit-down");
+          el.classList.add(state.active);
+        } else {
+          el.classList.remove(state.active);
+          el.classList.toggle("scroll-exit-up", state.above);
+          el.classList.toggle("scroll-exit-down", !state.above);
         }
       });
-    }, { threshold: 0.18 });
-    reveals.forEach(function (el) { revealObserver.observe(el); });
+    }
 
-    var headerObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("in");
-          headerObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.4 });
-    headers.forEach(function (el) { headerObserver.observe(el); });
+    window.addEventListener("scroll", updateTransitions, { passive: true });
+    window.addEventListener("resize", updateTransitions, { passive: true });
+    window.addEventListener("load", updateTransitions);
+    window.addEventListener("pageshow", updateTransitions);
+    updateTransitions();
 
     // Barras de progreso: crecen al entrar en pantalla
     // Se observa la pista (no el relleno), porque el relleno con scaleX(0)
