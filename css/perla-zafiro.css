@@ -26,6 +26,8 @@
 ::selection { color: #fff; }
 ::-webkit-scrollbar-thumb { background: var(--ground); }
 .scroll-progress { background: rgba(30, 50, 74, .06); }
+.progress-bar { background: rgba(30, 50, 74, .12); }
+.progress-bar::before { background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), rgba(242, 244, 247, .6) calc(10% - 1px) 10%); }
 .studio-wash {
     background:
         radial-gradient(1200px 640px at 82% -12%, rgba(40, 92, 155, .22), transparent 62%),
@@ -48,9 +50,7 @@
 .social-link:hover, .footer-social-link:hover { color: #fff; }
 .lang-toggle { background: radial-gradient(circle at 50% 50%, rgba(40, 92, 155, .06), transparent 70%); }
 .lang-toggle::before { background: radial-gradient(120px circle at var(--mx, 50%) var(--my, 50%), rgba(50, 108, 174, .12), transparent 70%); }
-.lang-toggle-dot { box-shadow: 0 0 0 4px rgba(40, 92, 155, .12); }
 .lang-toggle:hover { border-color: rgba(40, 92, 155, .6); }
-.lang-toggle:hover .lang-toggle-dot { box-shadow: 0 0 0 6px rgba(40, 92, 155, .16); }
 .lang-toggle:focus-visible { box-shadow: 0 0 0 2px rgba(50, 108, 174, .32); }
 .btn-primary { box-shadow: 0 10px 30px -16px rgba(40, 92, 155, .7); }
 .btn-primary:hover { box-shadow: 0 16px 36px -14px rgba(40, 92, 155, .5); }
@@ -99,8 +99,6 @@
 .project-image::after { background: linear-gradient(180deg, rgba(233, 238, 244, 0) 48%, rgba(233, 238, 244, .5)), repeating-linear-gradient(0deg, rgba(233, 238, 244, .14) 0 1px, transparent 1px 4px); }
 .skill-category:hover, .skill-item:hover { border-color: rgba(40, 92, 155, .5); }
 .skills-ai { border-color: rgba(40, 92, 155, .28); background: linear-gradient(150deg, rgba(255, 255, 255, .6), rgba(242, 244, 247, .94)); }
-.progress-bar { background: rgba(30, 50, 74, .12); }
-.progress-bar::before { background: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), rgba(242, 244, 247, .6) calc(10% - 1px) 10%); }
 .form-group input, .form-group textarea { background: rgba(242, 244, 247, .45); }
 .form-group input:focus, .form-group textarea:focus { background: rgba(242, 244, 247, .68); box-shadow: 0 0 0 3px rgba(40, 92, 155, .09); }
 .form-group input:-webkit-autofill, .form-group input:-webkit-autofill:hover,
@@ -111,6 +109,6 @@
 .search-box { background: rgba(233, 238, 244, .68); }
 .search-box:focus-within { box-shadow: 0 0 0 3px rgba(40, 92, 155, .09); }
 .no-results { background: rgba(233, 238, 244, .42); }
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
     .nav-menu { background: rgba(242, 244, 247, .98); }
 }

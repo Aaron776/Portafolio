@@ -35,7 +35,13 @@
     }
 
     hamburger.addEventListener("click", function () {
-      setMenu(!hamburger.classList.contains("active"));
+      var open = !hamburger.classList.contains("active");
+      setMenu(open);
+      if (open) navMenu.querySelector("a")?.focus();
+    });
+
+    window.matchMedia("(max-width: 1100px)").addEventListener("change", function (event) {
+      if (!event.matches) setMenu(false);
     });
 
     navMenu.querySelectorAll("a").forEach(function (link) {
@@ -222,75 +228,20 @@
   }
 
   /* ---------- Revelado por secciones + progreso ---------- */
-  function initScrollReveal() {
-    var targets = [];
-    document.querySelectorAll(".reveal").forEach(function (el) {
-      targets.push({ el: el, active: "reveal-in" });
-    });
-    document.querySelectorAll(".section-header").forEach(function (el) {
-      targets.push({ el: el, active: "in" });
-    });
+  function initSkillBars() {
+    var tracks = document.querySelectorAll(".progress-bar");
+    if (!tracks.length) return;
 
-    function updateTransitions() {
-      var vh = window.innerHeight;
-
-      // Primero se leen todas las cajas y después se escriben las clases:
-      // así se evita forzar un reflow por cada elemento en cada scroll.
-      var states = targets.map(function (item) {
-        var rect = item.el.getBoundingClientRect();
-        return {
-          el: item.el,
-          active: item.active,
-          visible: rect.bottom > 0 && rect.top < vh,
-          above: rect.bottom <= 0
-        };
-      });
-
-      states.forEach(function (state) {
-        var el = state.el;
-        if (state.visible) {
-          el.classList.remove("scroll-exit-up", "scroll-exit-down");
-          el.classList.add(state.active);
-        } else {
-          el.classList.remove(state.active);
-          el.classList.toggle("scroll-exit-up", state.above);
-          el.classList.toggle("scroll-exit-down", !state.above);
-        }
-      });
-    }
-
-    window.addEventListener("scroll", updateTransitions, { passive: true });
-    window.addEventListener("resize", updateTransitions, { passive: true });
-    window.addEventListener("load", updateTransitions);
-    window.addEventListener("pageshow", updateTransitions);
-    updateTransitions();
-
-    // Barras de progreso: crecen al entrar en pantalla
-    // Se observa la pista (no el relleno), porque el relleno con scaleX(0)
-    // tiene caja de ancho cero y nunca intersecta el observer.
-    var trackObserver = new IntersectionObserver(function (entries) {
+    var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
-        var track = entry.target;
-        var bar = track.querySelector(".progress-fill");
-        if (!bar || bar.dataset.done) return;
-        bar.dataset.done = "1";
-        var w = parseFloat(bar.getAttribute("data-width") || "0");
-        if (reduceMotion) {
-          bar.style.transform = "scaleX(" + (w / 100).toFixed(3) + ")";
-        } else {
-          requestAnimationFrame(function () {
-            bar.style.transform = "scaleX(" + (w / 100).toFixed(3) + ")";
-          });
-        }
-        trackObserver.unobserve(track);
+        var fill = entry.target.querySelector(".progress-fill");
+        fill.style.transform = "scaleX(" + Number(fill.dataset.width) / 100 + ")";
+        observer.unobserve(entry.target);
       });
     }, { threshold: 0.5 });
-    document.querySelectorAll(".progress-bar").forEach(function (track) {
-      var bar = track.querySelector(".progress-fill");
-      if (bar) bar.style.transform = "scaleX(0)";
-      trackObserver.observe(track);
-    });
+
+    tracks.forEach(function (track) { observer.observe(track); });
   }
 
   function initScrollProgress() {
@@ -397,7 +348,7 @@
     initHeroScene();
     initTilt3D();
     initCountUp();
-    initScrollReveal();
+    initSkillBars();
     initStackMarquee();
     initScrollProgress();
     initScrollSpy();

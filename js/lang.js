@@ -12,9 +12,9 @@
       hero: {
         h1Pre: "Hola, soy",
         h1Accent: "Aaron Ortiz",
-        sub: "Desarrollador de Software especializado en construir soluciones digitales modernas y eficientes",
+        sub: "Desarrollador full stack junior. Construyo sistemas web de gestión con PHP, JavaScript y bases de datos relacionales.",
         btnPro: "Ver Proyectos",
-        btnCon: "Conectar",
+        btnCon: "Contacto",
         btnCv: "Descargar CV",
         chip: "10 SISTEMAS · 4 DESTACADOS",
         tag: "AARON ORTIZ",
@@ -44,21 +44,21 @@
         title: "Trayectoria <span class=accent>profesional</span>",
         sub: "Desarrollo de soluciones empresariales y sistemas a medida",
         p1t: "Desarrollador de Software",
-        p1c: "Freelance / Proyectos Independientes",
-        p1p: "2022 - Presente",
+        p1c: "BK Solutions",
+        p1p: "2021 – 2023",
         p1i: [
-          "Desarrollo de sistemas de gestión empresarial (carnicería, veterinaria, taller mecánico, parqueadero)",
-          "Implementación de aplicaciones web con PHP, Laravel y bases de datos relacionales",
-          "Creación de APIs RESTful y sistemas con autenticación y roles de usuario",
-          "Optimización de consultas SQL y diseño de bases de datos"
+          "Colaboré en el desarrollo de un sistema web para la gestión y compra de materiales de construcción.",
+          "Implementé lógica de negocio y funcionalidades del backend.",
+          "Diseñé y desarrollé una interfaz adaptable con Angular y TypeScript.",
+          "Gestioné el almacenamiento de datos con Firebase."
         ],
-        p2t: "Desarrollador Web",
-        p2c: "Proyectos Académicos y Personales",
-        p2p: "2020 - 2022",
+        p2t: "Proyecto de Vinculación con la Sociedad",
+        p2c: "Universidad Iberoamericana del Ecuador",
+        p2p: "2022",
         p2i: [
-          "Desarrollo frontend con HTML5, CSS3, JavaScript y Bootstrap",
-          "Integración con bases de datos MySQL y PostgreSQL",
-          "Aplicación de buenas prácticas de código y diseño responsivo"
+          "Lideré talleres para personas mayores sobre el uso de aplicaciones móviles de salud y seguridad.",
+          "Organicé actividades para enseñar competencias digitales básicas.",
+          "Apliqué conocimientos de tecnología educativa para fomentar la inclusión digital."
         ],
         btn: "Ver Todos los Proyectos"
       },
@@ -113,13 +113,13 @@
       contact: {
         plate: "Contáctame",
         title: "Trabajemos <span class=accent>juntos</span>",
-        sub: "¿Tienes un proyecto en mente? ¡Hablemos!",
+        sub: "¿Buscas un desarrollador full stack junior? Escríbeme por correo o LinkedIn.",
         info: "Información de Contacto",
         email: "Email",
         phone: "Teléfono",
         loc: "Ubicación",
         locv: "Quito, Ecuador",
-        social: "Sígueme",
+        social: "Perfiles profesionales",
         form: "Envíame un Mensaje",
         lName: "Nombre completo *",
         lEmail: "Email *",
@@ -156,9 +156,9 @@
       hero: {
         h1Pre: "Hi, I'm",
         h1Accent: "Aaron Ortiz",
-        sub: "Software Developer focused on building modern, efficient digital solutions",
+        sub: "Junior full-stack developer. I build web applications for business operations using PHP, JavaScript, and relational databases.",
         btnPro: "View Projects",
-        btnCon: "Get in Touch",
+        btnCon: "Contact",
         btnCv: "Download CV",
         chip: "10 SYSTEMS · 4 FEATURED",
         tag: "AARON ORTIZ",
@@ -188,21 +188,21 @@
         title: "Professional <span class=accent>journey</span>",
         sub: "Building enterprise solutions and custom systems",
         p1t: "Software Developer",
-        p1c: "Freelance / Independent Projects",
-        p1p: "2022 - Present",
+        p1c: "BK Solutions",
+        p1p: "2021 – 2023",
         p1i: [
-          "Built business management systems (butchery, veterinary, auto shop, parking lot)",
-          "Developed web apps with PHP, Laravel and relational databases",
-          "Created RESTful APIs with auth and role-based access",
-          "Optimized SQL queries and database design"
+          "Collaborated on a web system for managing and purchasing construction materials.",
+          "Implemented business logic and backend features.",
+          "Designed and built a responsive interface with Angular and TypeScript.",
+          "Managed the system's data storage with Firebase."
         ],
-        p2t: "Web Developer",
-        p2c: "Academic & Personal Projects",
-        p2p: "2020 - 2022",
+        p2t: "Community Outreach Project",
+        p2c: "Universidad Iberoamericana del Ecuador",
+        p2p: "2022",
         p2i: [
-          "Frontend with HTML5, CSS3, JavaScript and Bootstrap",
-          "Integrated MySQL and PostgreSQL databases",
-          "Applied clean code practices and responsive design"
+          "Led workshops for older adults on using mobile apps for health and safety.",
+          "Organized activities to teach basic digital skills.",
+          "Applied educational technology to promote digital inclusion."
         ],
         btn: "View All Projects"
       },
@@ -257,13 +257,13 @@
       contact: {
         plate: "Contact Me",
         title: "Let's work <span class=accent>together</span>",
-        sub: "Got a project in mind? Let's talk!",
+        sub: "Hiring a junior full-stack developer? Reach me by email or on LinkedIn.",
         info: "Contact Information",
         email: "Email",
         phone: "Phone",
         loc: "Location",
         locv: "Quito, Ecuador",
-        social: "Follow me",
+        social: "Professional profiles",
         form: "Send me a Message",
         lName: "Full name *",
         lEmail: "Email *",
@@ -296,7 +296,7 @@
   const projectEnglish = {
     Sistema_Gestion_Carniceria: [
       "Butcher Shop Management System",
-      "Comprehensive MVC-based system for managing sales, inventory and users in a butcher shop."
+      "I built a web system for recording sales and tracking stock at a butcher shop. I organized the PHP code using MVC and separated permissions for administrators, cashiers, and stockroom staff. The repository documents the sales, inventory, and reporting modules."
     ],
     Sistema_Gestion_Veterinaria: [
       "Veterinary Clinic Management System",
@@ -308,7 +308,7 @@
     ],
     Sistema_Gestion_Taller_Mecanico: [
       "Auto Repair Shop Management System",
-      "Work order management, status tracking, user roles and PDF and Excel report generation."
+      "I built a system for recording work orders and tracking each service. I separated permissions for receptionists, mechanics, and administrators. The system uses PHP with MVC and MySQL, and generates PDF and Excel reports."
     ],
     Sistemas_Gestion_Penintenciaria: [
       "Prison Management Web System",
@@ -320,7 +320,7 @@
     ],
     "Sistema-Agendar-Turnos": [
       "Medical Appointment System",
-      "Application for scheduling and managing appointments at a medical center, improving patient care and reducing waiting times."
+      "Application for scheduling and managing appointments at a medical center."
     ],
     Sistema_Gestion_Incidentes_Educativos: [
       "School Incident Management",
@@ -362,10 +362,13 @@
     document.documentElement.lang = lang;
     localStorage.setItem("lang", lang);
 
-    document.querySelectorAll(".lang-toggle").forEach((btn) => {
-      btn.classList.toggle("is-en", lang === "en");
-      btn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
-    });
+    const langButton = document.querySelector(".lang-toggle");
+    if (langButton) {
+      langButton.textContent = lang === "en" ? "ES" : "EN";
+      langButton.setAttribute("aria-label", lang === "en" ? "Switch to Spanish" : "Cambiar a inglés");
+    }
+    const menuButton = document.getElementById("hamburger");
+    if (menuButton) menuButton.setAttribute("aria-label", lang === "en" ? "Navigation menu" : "Menú de navegación");
 
     const set = (sel, val, html) => {
       const el = document.querySelector(sel);
@@ -447,27 +450,24 @@
     const cruxbyte = lang === "en" ? {
       title: "Software Developer",
       company: "CruxByte ERP / Collaborative project",
-      period: "2026 – Present",
       items: [
-        "I participate in developing a modular ERP for business management.",
-        "I implement and review features for sales, purchasing, inventory, finance and electronic invoicing.",
-        "I collaborate on architecture decisions, per-client data separation and access controls.",
-        "I test and review changes using branches, Pull Requests and CI."
+        "I helped develop a modular ERP for business management.",
+        "I implemented and reviewed features for sales, purchasing, inventory, finance and electronic invoicing.",
+        "I collaborated on architecture decisions, per-client data separation and access controls.",
+        "I tested and reviewed changes using branches, pull requests and CI."
       ]
     } : {
       title: "Desarrollador de Software",
       company: "CruxByte ERP / Proyecto colaborativo",
-      period: "2026 – Presente",
       items: [
-        "Participo en el desarrollo de un ERP modular para la gestión empresarial.",
-        "Implemento y reviso funcionalidades para ventas, compras, inventario, finanzas y facturación electrónica.",
-        "Colaboro en decisiones sobre arquitectura, separación de datos por cliente y controles de acceso.",
-        "Realizo pruebas y revisión de cambios mediante ramas, Pull Requests y CI."
+        "Participé en el desarrollo de un ERP modular para la gestión empresarial.",
+        "Implementé y revisé funcionalidades para ventas, compras, inventario, finanzas y facturación electrónica.",
+        "Colaboré en decisiones sobre arquitectura, separación de datos por cliente y controles de acceso.",
+        "Realicé pruebas y revisé cambios mediante ramas, pull requests y CI."
       ]
     };
     set("#experience-cruxbyte .experience-title", cruxbyte.title);
     set("#experience-cruxbyte .company", cruxbyte.company);
-    set("#experience-cruxbyte .period", cruxbyte.period);
     const cruxbyteItems = document.querySelectorAll("#experience-cruxbyte .experience-list li");
     cruxbyte.items.forEach((text, i) => { if (cruxbyteItems[i]) cruxbyteItems[i].textContent = text; });
     set(".experience-button-container .btn", `<i class="fa-solid fa-briefcase" aria-hidden="true"></i> ${t.exp.btn}`, true);
@@ -488,11 +488,10 @@
     set("#proyectos .section-header::before", t.proj.plate);
     set("#proyectos .section-title", t.proj.title, true);
     set("#proyectos .section-subtitle", t.proj.sub);
-    setAll(".project-card .project-sys", t.proj.sys);
     translateProjects(lang);
     setAll(".repo-btn-text:not([data-private-label])", t.proj.btn);
     setAll("[data-private-label]", t.proj.priv);
-    set(".section-top .experience-button-container .btn, #proyectos ~ .experience-button-container .btn", `<i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${t.proj.more}`, true);
+    set("#proyectos .experience-button-container .btn", `<i class="fa-solid fa-layer-group" aria-hidden="true"></i> ${t.proj.more}`, true);
 
     set("#habilidades .section-header::before", t.skills.plate);
     set("#habilidades .section-title", t.skills.title, true);
@@ -540,9 +539,11 @@
       set("#proyectos .section-title", t.catalog.title, true);
       set("#proyectos .section-subtitle", t.catalog.sub);
       const si = document.getElementById("searchInput");
-      if (si) si.setAttribute("placeholder", t.catalog.search);
-      set("#clearSearch", `<i class="fa-solid fa-xmark"></i> ${t.catalog.clear}`, true);
-      set("#resultsCount", t.catalog.count);
+      if (si) {
+        si.setAttribute("placeholder", t.catalog.search);
+        set("label[for='searchInput']", t.catalog.search.replace(/\.\.\.$/, ""));
+      }
+      document.getElementById("clearSearch")?.setAttribute("aria-label", t.catalog.clear);
       set("#noResults h3", t.catalog.noneT);
       set("#noResults p", t.catalog.noneP);
       if (si?.value) si.dispatchEvent(new Event("input"));
@@ -551,21 +552,14 @@
   }
 
   function initLang() {
-    const existing = document.querySelectorAll(".lang-toggle");
-    if (existing.length) return;
     const shell = document.querySelector(".nav-shell");
-    const menu = document.getElementById("nav-menu");
-    if (!shell) return;
+    if (!shell || shell.querySelector(".lang-toggle")) return;
 
     const btn = document.createElement("button");
     btn.className = "lang-toggle";
     btn.type = "button";
-    btn.setAttribute("aria-label", "Cambiar idioma / Switch language");
-    btn.innerHTML = '<span class="lang-toggle-dot"></span><span class="lang-toggle-text"></span>';
-
     btn.addEventListener("click", () => {
-      const cur = localStorage.getItem("lang") || "es";
-      applyLang(cur === "es" ? "en" : "es");
+      applyLang(document.documentElement.lang === "es" ? "en" : "es");
     });
 
     btn.addEventListener("mousemove", (e) => {
@@ -576,27 +570,8 @@
     btn.addEventListener("mouseleave", () => { btn.style.removeProperty("--mx"); btn.style.removeProperty("--my"); });
 
     shell.insertBefore(btn, document.getElementById("hamburger"));
-    if (menu) {
-      const mbtn = btn.cloneNode(true);
-      mbtn.addEventListener("click", () => {
-        const cur = localStorage.getItem("lang") || "es";
-        applyLang(cur === "es" ? "en" : "es");
-        menu.classList.remove("active");
-        document.body.classList.remove("nav-open");
-        const ham = document.getElementById("hamburger");
-        if (ham) { ham.classList.remove("active"); ham.setAttribute("aria-expanded", "false"); }
-      });
-      mbtn.addEventListener("mousemove", (e) => {
-        const r = mbtn.getBoundingClientRect();
-        mbtn.style.setProperty("--mx", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
-        mbtn.style.setProperty("--my", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
-      });
-      mbtn.addEventListener("mouseleave", () => { mbtn.style.removeProperty("--mx"); mbtn.style.removeProperty("--my"); });
-      menu.appendChild(mbtn);
-    }
-
     const saved = localStorage.getItem("lang") || "es";
-    applyLang(saved);
+    applyLang(saved === "en" ? "en" : "es");
   }
 
   if (document.readyState === "loading") {

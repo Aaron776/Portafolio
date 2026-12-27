@@ -60,7 +60,7 @@
                     <a href="#habilidades" class="nav-link">Habilidades</a>
                     <a href="#contacto" class="nav-contact-btn">Contacto</a>
                 </div>
-                <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+                <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-controls="nav-menu" aria-expanded="false">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -78,17 +78,17 @@
                     Hola, soy <span class="accent">Aaron Ortiz</span>
                 </h1>
                 <p class="hero-subtitle">
-                    Desarrollador de Software especializado en construir soluciones digitales modernas y eficientes
+                    Desarrollador full stack junior. Construyo sistemas web de gestión con PHP, JavaScript y bases de datos relacionales.
                 </p>
                 <div class="hero-buttons">
                     <a href="#proyectos" class="btn btn-primary">
                         <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Ver Proyectos
                     </a>
-                    <a href="#contacto" class="btn btn-secondary">
-                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Conectar
-                    </a>
-                    <a href="docs/CURRICULUM-SOFTWARE.pdf" class="btn btn-cv" download="Aaron_Ortiz_CV.pdf">
+                    <a href="docs/CURRICULUM%20VITAE%20INGENIERO%20EN%20SOFTWARE.pdf" class="btn btn-cv" download="Aaron_Ortiz_CV.pdf">
                         <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Descargar CV
+                    </a>
+                    <a href="#contacto" class="btn btn-secondary">
+                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contacto
                     </a>
                 </div>
             </div>
@@ -223,15 +223,15 @@
                         <div class="experience-title-content">
                             <h3 class="experience-title">Desarrollador de Software</h3>
                             <span class="company">CruxByte ERP / Proyecto colaborativo</span>
-                            <span class="period">2026 – Presente</span>
+                            <span class="period">2026–2027</span>
                         </div>
                     </div>
                     <div class="experience-content">
                         <ul class="experience-list">
-                            <li>Participo en el desarrollo de un ERP modular para la gestión empresarial.</li>
-                            <li>Implemento y reviso funcionalidades para ventas, compras, inventario, finanzas y facturación electrónica.</li>
-                            <li>Colaboro en decisiones sobre arquitectura, separación de datos por cliente y controles de acceso.</li>
-                            <li>Realizo pruebas y revisión de cambios mediante ramas, Pull Requests y CI.</li>
+                            <li>Participé en el desarrollo de un ERP modular para la gestión empresarial.</li>
+                            <li>Implementé y revisé funcionalidades para ventas, compras, inventario, finanzas y facturación electrónica.</li>
+                            <li>Colaboré en decisiones sobre arquitectura, separación de datos por cliente y controles de acceso.</li>
+                            <li>Realicé pruebas y revisé cambios mediante ramas, pull requests y CI.</li>
                         </ul>
                         <div class="experience-tech">
                             <span class="tech-tag">PYTHON</span>
@@ -259,9 +259,9 @@
                     <div class="experience-content">
                         <ul class="experience-list">
                             <li>Participé activamente en el desarrollo de un sistema web para la gestión y compra de materiales de construcción, colaborando en todas las etapas del ciclo de vida del proyecto.</li>
-                            <li>Implementé la lógica de negocio y las funcionalidades principales del backend, garantizando un rendimiento eficiente y una arquitectura escalable.</li>
+                            <li>Implementé lógica de negocio y funcionalidades del backend para la gestión y compra de materiales.</li>
                             <li>Diseñé y desarrollé la interfaz de usuario utilizando Angular y TypeScript, priorizando un diseño responsive y una experiencia de usuario intuitiva.</li>
-                            <li>Administré la base de datos mediante Firebase, asegurando un almacenamiento seguro, estable y accesible de la información.</li>
+                            <li>Gestioné el almacenamiento de datos del sistema con Firebase.</li>
                         </ul>
                         <div class="experience-tech">
                             <span class="tech-tag">Angular</span>
@@ -375,14 +375,14 @@
             </div>
             <div class="projects-grid reveal">
                 <!-- Proyecto 1: Carnicería -->
-                <article class="project-card panel3d" data-tilt>
+                <article id="proyecto-carniceria" class="project-card panel3d" data-tilt>
                     <div class="project-image">
-                        <img src="img/sistema_gestion_carniceria.webp" alt="Sistema de Gestión para Carnicería" width="1280" height="637" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Carniceria'">
+                        <img src="img/sistema_gestion_carniceria.webp" alt="Página de inicio de El Gaucho, sistema de gestión para carnicería" width="1280" height="637" loading="lazy" decoding="async">
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_01</span>
                         <h3 class="project-title">Sistema de Gestión para Carnicería</h3>
-                        <p class="project-description">Sistema integral basado en Arquitectura MVC para administrar ventas, inventario y usuarios en una carnicería.</p>
+                        <p class="project-description">Desarrollé un sistema web para registrar ventas y controlar el stock de una carnicería. Organicé el código en PHP con MVC y separé las funciones por rol: administración, caja y bodega. El repositorio documenta los módulos de ventas, inventario y reportes.</p>
                         <div class="project-tech">
                             <span class="tech-tag">PHP (POO)</span>
                             <span class="tech-tag">MySQL</span>
@@ -450,14 +450,14 @@
                 </article>
 
                 <!-- Proyecto 4: Taller Mecánico -->
-                <article class="project-card panel3d" data-tilt>
+                <article id="proyecto-taller" class="project-card panel3d" data-tilt>
                     <div class="project-image">
-                        <img src="img/sistema_gestion_taller_mecanico.webp" alt="Sistema de Gestión para Taller Mecánico" width="1280" height="637" loading="lazy" decoding="async" onerror="this.src='https://via.placeholder.com/800x600?text=Sistema+Taller+Mecanico'">
+                        <img src="img/sistema_gestion_taller_mecanico.webp" alt="Interfaz del sistema de gestión para taller mecánico" width="1280" height="637" loading="lazy" decoding="async">
                     </div>
                     <div class="project-content">
                         <span class="project-sys">SYS_04</span>
                         <h3 class="project-title">Sistema para Taller Mecánico</h3>
-                        <p class="project-description">Gestión de órdenes de trabajo, seguimiento de estados, roles de usuario y generación de reportes en PDF y Excel.</p>
+                        <p class="project-description">Desarrollé un sistema para registrar órdenes de trabajo y seguir el estado de cada servicio. Separé las funciones de recepción, mecánica y administración por rol. El sistema usa PHP con MVC y MySQL, y genera reportes en PDF y Excel.</p>
                         <div class="project-tech">
                             <span class="tech-tag">PHP (MVC)</span>
                             <span class="tech-tag">MySQL</span>
@@ -622,99 +622,78 @@
                 </div>
             </div>
 
-            <!-- Barras de progreso -->
-            <div class="progress-section reveal">
+            <div class="progress-section">
                 <h3 class="progress-title">Nivel de Experiencia</h3>
                 <div class="progress-grid">
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" class="tech-logo">
                                 <span>JavaScript</span>
                             </div>
                             <span class="progress-percent">40%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="40"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="40"></div></div>
                     </div>
-
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="" class="tech-logo">
                                 <span>PHP</span>
                             </div>
                             <span class="progress-percent">50%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="50"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="50"></div></div>
                     </div>
-
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" class="tech-logo">
                                 <span>Laravel</span>
                             </div>
                             <span class="progress-percent">50%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="50"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="50"></div></div>
                     </div>
-
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="Database Design" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" class="tech-logo">
                                 <span>Database Design</span>
                             </div>
                             <span class="progress-percent">50%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="50"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="50"></div></div>
                     </div>
-
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="UI/UX Design" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="" class="tech-logo">
                                 <span>UI/UX Design</span>
                             </div>
                             <span class="progress-percent">75%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="75"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="75"></div></div>
                     </div>
-
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" class="tech-logo">
                                 <span>Python</span>
                             </div>
                             <span class="progress-percent">50%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="50"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="50"></div></div>
                     </div>
-
                     <div class="progress-item">
                         <div class="progress-header">
                             <div class="tech-logo-name">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML &amp; CSS" class="tech-logo">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" class="tech-logo">
                                 <span>HTML &amp; CSS</span>
                             </div>
                             <span class="progress-percent">60%</span>
                         </div>
-                        <div class="progress-bar">
-                            <div class="progress-fill" data-width="60"></div>
-                        </div>
+                        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" data-width="60"></div></div>
                     </div>
                 </div>
             </div>
@@ -729,7 +708,7 @@
                     <span class="accent">Contáctame</span>
                 </h2>
                 <p class="section-subtitle">
-                    ¿Tienes un proyecto en mente? ¡Hablemos!
+                    ¿Buscas un desarrollador full stack junior? Escríbeme por correo o LinkedIn.
                 </p>
             </div>
 
@@ -769,19 +748,15 @@
                     </div>
 
                     <div class="social-section">
-                        <h3 class="social-title">Conecta Conmigo</h3>
+                        <h3 class="social-title">Perfiles profesionales</h3>
                         <div class="social-links">
-                            <a href="https://www.facebook.com/aron.ldf?locale=es_LA" class="social-link" title="Facebook" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-facebook-f" aria-hidden="true"></i>
-                            </a>
-                            <a href="https://www.instagram.com/aronortiz88/" class="social-link" title="Instagram" target="_blank" rel="noopener noreferrer">
-                                <i class="fab fa-instagram" aria-hidden="true"></i>
-                            </a>
                             <a href="https://www.linkedin.com/in/aaron-ortiz-alban-409632243/" class="social-link" title="LinkedIn" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                <span>LinkedIn</span>
                             </a>
                             <a href="https://github.com/Aaron776" class="social-link" title="GitHub" target="_blank" rel="noopener noreferrer">
                                 <i class="fab fa-github" aria-hidden="true"></i>
+                                <span>GitHub</span>
                             </a>
                         </div>
                     </div>
